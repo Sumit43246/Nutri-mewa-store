@@ -1,0 +1,9 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nutri Mewa — Admin</title><link rel="stylesheet" href="/admin.css"></head>
+<body><main class="wrap"><header><a href="/">← View Store</a><h1>Nutri Mewa <span>Admin</span></h1><p>Manage your products and customer enquiries.</p></header>
+<section id="loginPanel" class="panel"><h2>Admin sign in</h2><form id="loginForm"><label>Username<input name="username" required autocomplete="username"></label><label>Password<input name="password" type="password" required autocomplete="current-password"></label><button>Sign in</button><p class="error" id="loginError"></p></form></section>
+<section id="dashboard" hidden><div class="toolbar"><h2>Dashboard</h2><button class="secondary" id="logout">Log out</button></div>
+<div class="tabs"><button class="tab active" data-tab="orders">Orders</button><button class="tab" data-tab="products">Products</button></div>
+<div id="ordersTab" class="panel"><h3>Customer orders / enquiries</h3><div id="ordersList">Loading…</div></div>
+<div id="productsTab" class="panel" hidden><h3>Product catalogue</h3><form id="productForm" class="product-form"><input name="name" placeholder="Product name" required><input name="image" placeholder="Image URL" required><input name="description" placeholder="Short description"><button>Add product</button></form><div id="productsList"></div></div>
+</section></main><script src="/admin.js"></script></body></html>
